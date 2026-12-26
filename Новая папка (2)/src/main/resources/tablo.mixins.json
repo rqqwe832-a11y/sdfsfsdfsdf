@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "ru.tablo.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["GuiGraphicsExtractorMixin", "PlayerScoreEntryMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

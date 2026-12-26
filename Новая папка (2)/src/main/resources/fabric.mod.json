@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "tablo",
+  "version": "1.0.0",
+  "name": "Tablo Settings",
+  "description": "Настройка бокового табло: размер, фон, позиция, цифры.",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.tablo.TabloMod"] },
+  "mixins": ["tablo.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
